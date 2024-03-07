@@ -1,4 +1,4 @@
-Plan:
+Plan (code: https://github.com/barabasandrea/lift_motion_test/tree/main/src):
 ![elevator_motion](https://github.com/barabasandrea/lift_motion_test/assets/162350792/491ec2c7-33d1-4f4b-8179-efa4a574d00c)
 Demo:http://127.0.0.1:8000/1/lift/2/motion
 
